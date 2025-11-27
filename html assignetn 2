@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priya Sharma - Web Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbrand">Priya Sharma</div>
+        <div class="navlinks">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Creative Web Designer</h1>
+        <p>I design beautiful, responsive websites that help businesses grow.</p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>My Services</h2>
+        <div class="servicesgrid">
+            <div class="servicecard">
+                <h3>Web Design</h3>
+                <p>Custom, responsive website designs that look great on any device.</p>
+            </div>
+            <div class="servicecard">
+                <h3>UI/UX Design</h3>
+                <p>User-centered interfaces that feel intuitive and engaging.</p>
+            </div>
+            <div class="servicecard">
+                <h3>Branding</h3>
+                <p>Complete brand identity packages — from logos to style guides.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <h2>My Work</h2>
+        <div class="portfoliogrid">
+            <div class="portfolioitem">Project 1</div>
+            <div class="portfolioitem">Project 2</div>
+            <div class="portfolioitem">Project 3</div>
+            <div class="portfolioitem">Project 4</div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Get In Touch</h2>
+        <form class="contactform" onsubmit="return false;">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2024 Priya Sharma. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
+#style.css
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Times new roman, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);   top: 0;
+}
+
+.navbrand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #6c63ff;
+  letter-spacing: 0.5px;
+}
+
+.navlinks a {
+  margin-left: 1.8rem;
+  text-decoration: none;
+  color: #333
+}
+
+.navlinks a:hover {
+  color: #6c63ff;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  color: #6c63ff;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.services {
+  padding: 4rem 5%;
+}
+
+.services h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.servicesgrid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.servicecard {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  text-align: center;
+  flex: 1 1 250px;
+  transition: transform 0.2s ease;
+}
+
+.servicecard:hover {
+  transform: translateY(-4px);
+}
+
+.portfolio {
+  padding: 4rem 5%;
+  background: #f8f9fa;
+}
+
+.portfolio h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.portfoliogrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.portfolioitem {
+  background: #6c63ff;
+  color: #fff;
+  padding: 3rem 2rem;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.portfolioitem:hover {
+  background: #5752d4;
+}
+
+.contact {
+  padding: 4rem 5%;
+}
+
+.contact h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.contactform {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contactform input,
+.contactform textarea {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.contactform input:focus,
+.contactform textarea:focus {
+  outline: none;
+  border-color: #6c63ff;
+}
+
+.contactform button {
+  background: #6c63ff;
+  
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.contactform button:hover {
+  background: #5752d4;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #333;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navlinks a {
+    margin: 0 1rem;
+  
+
+  .servicesgrid {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  
+}
